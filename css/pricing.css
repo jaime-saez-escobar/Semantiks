@@ -1,0 +1,37 @@
+.host {
+  color: var(--blue);
+  font-weight: bold;
+}
+
+.price {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.card ul {
+  margin: 0 0 18px;
+  padding-left: 20px;
+}
+
+.price-table {
+  width: 100%;
+  margin-bottom: 16px;
+  border-collapse: collapse;
+}
+
+.price-table th,
+.price-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: normal;
+  text-align: left;
+}
+
+.price-table td {
+  text-align: right;
+}
+
+.price-table .total th,
+.price-table .total td {
+  font-weight: bold;
+}

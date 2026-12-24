@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semantiks | Product</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/pricing.css">
 </head>
 <body>
   <header>
@@ -24,9 +25,103 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Product</h1>
-    <p>Content coming in Phase 3.</p>
+  <main class="wide">
+    <section>
+      <div class="inner">
+        <h1>A complete RAG, ready to work with your database</h1>
+        <p class="lead">Three parts that we set up and connect for you.</p>
+      </div>
+    </section>
+
+    <section class="tinted">
+      <div class="inner">
+        <div class="section-title">
+          <h2>What is included</h2>
+          <small>RAG = retrieval-augmented generation</small>
+        </div>
+        <div class="columns">
+          <div>
+            <h3>Embedding model</h3>
+            <p>Represents the meaning of a text as a list of numbers, called a vector. Similar texts get similar vectors.</p>
+          </div>
+          <div>
+            <h3>Vector database</h3>
+            <p>Stores the vectors of your documents and compares them in every search.</p>
+          </div>
+          <div>
+            <h3>LLM</h3>
+            <p>The part your team talks to. It writes answers based on the passages it receives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="inner">
+        <h2>How it works</h2>
+        <p class="lead">We index your documents once, before the first question, and again when they change. After that, every question follows these five steps.</p>
+        <figure class="diagram">
+          <object type="image/svg+xml" data="../assets/images/how-it-works.svg" role="img" aria-label="Documents are indexed beforehand by the embedding model. 1: the user asks the LLM a question. 2: the LLM sends the search to the embedding model. 3: the embedding model turns it into a vector for the vector database. 4: the closest passages, by cosine similarity, go back to the LLM and the embedding model. 5: the LLM answers the user."></object>
+        </figure>
+      </div>
+    </section>
+
+    <section class="tinted">
+      <div class="inner">
+        <h2>Use cases</h2>
+        <div class="columns">
+          <div>
+            <h3>Customer support</h3>
+            <p class="example">"Has anyone reported this error before?"</p>
+            <p>Finds past tickets about the same problem, even when each customer described it differently.</p>
+          </div>
+          <div>
+            <h3>Human resources</h3>
+            <p class="example">"How many days off do I get for moving house?"</p>
+            <p>Answers employees from the collective agreement and internal policies.</p>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <p class="example">"What notice period did we agree with this supplier?"</p>
+            <p>Goes to the right clause without reading the whole contract.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="inner">
+        <h2>Plans and pricing</h2>
+        <p class="lead">Both plans include the same system. What changes is who runs it.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Product</h3>
+            <p class="host">You host everything</p>
+            <p class="price">€12,000, one-time payment</p>
+            <p>We install the system on your servers and hand it over. From then on, your team runs it.</p>
+            <ul>
+              <li>Your data stays on your servers</li>
+              <li>No monthly fee</li>
+              <li>You need your own hardware</li>
+            </ul>
+            <a class="btn" href="contact.html">Request an installation</a>
+          </div>
+          <div class="card">
+            <h3>Service</h3>
+            <p class="host">We host the parts you choose</p>
+            <p class="price">From €90 per month</p>
+            <table class="price-table">
+              <tr><th scope="row">Embedding model</th><td>€90 / month</td></tr>
+              <tr><th scope="row">Vector database</th><td>€120 / month</td></tr>
+              <tr><th scope="row">LLM</th><td>€290 / month</td></tr>
+              <tr class="total"><th scope="row">All three</th><td>€450 / month</td></tr>
+            </table>
+            <p>We maintain and update every part we host.</p>
+            <a class="btn" href="contact.html">Choose your parts</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
