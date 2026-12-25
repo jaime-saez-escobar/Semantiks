@@ -70,3 +70,177 @@ footer ul {
 footer p {
   margin: 0;
 }
+
+/* Content sections (Home and Product) */
+:root {
+  --blue: #1d3fbb;
+  --tint: #eef2ff;
+  --text: #1c2233;
+  --muted: #566078;
+  --line: #d5dbea;
+}
+
+.wide {
+  padding: 0;
+  color: var(--text);
+}
+
+.wide section {
+  padding: 52px 24px;
+}
+
+.wide h1,
+.wide h2,
+.wide h3 {
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.wide h1 {
+  font-size: 2.8rem;
+  max-width: 760px;
+  margin-bottom: 18px;
+}
+
+.wide h2 {
+  font-size: 1.8rem;
+}
+
+.wide h3 {
+  font-size: 1.25rem;
+}
+
+.wide p {
+  margin: 0 0 14px;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.tinted {
+  background: var(--tint);
+}
+
+.wide .lead {
+  font-size: 1.2rem;
+  max-width: 700px;
+  color: var(--muted);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 2px solid var(--blue);
+  border-radius: 8px;
+  background: var(--blue);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-outline {
+  background: none;
+  color: var(--blue);
+}
+
+.section-title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0 24px;
+}
+
+.section-title small,
+.columns p,
+.source,
+figcaption {
+  color: var(--muted);
+}
+
+.columns,
+.cards {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.columns {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.cards {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.columns > div {
+  border-top: 3px solid var(--blue);
+  padding-top: 14px;
+}
+
+.columns .example {
+  color: var(--text);
+}
+
+.card {
+  margin: 0;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.card blockquote {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.question {
+  padding: 14px 18px;
+  border-radius: 12px 12px 12px 0;
+  background: var(--tint);
+}
+
+.wide .source {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.diagram {
+  margin: 20px 0 0;
+}
+
+.diagram object {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .columns,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .wide h1 {
+    font-size: 2.1rem;
+  }
+}
