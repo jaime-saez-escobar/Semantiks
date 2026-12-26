@@ -29,12 +29,17 @@ nav ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 15px;
+  gap: 8px 28px;
 }
 
 nav a {
   text-decoration: none;
   color: #222;
+}
+
+/* Home link */
+nav li:first-child a {
+  color: var(--blue);
 }
 
 .logo {
@@ -233,12 +238,6 @@ figcaption {
   height: auto;
 }
 
-.diagram figcaption {
-  margin-top: 8px;
-  font-size: 0.85rem;
-  text-align: right;
-}
-
 /* Both plan buttons sit at the bottom of their card, at the same height */
 #pricing .card {
   display: flex;
@@ -284,7 +283,29 @@ figcaption {
   background-clip: text;
 }
 
+/* Stars and score right next to the title */
+.wide .rating-total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  margin: -5px auto 10px 0;
+  line-height: 1;
+}
+
+.rating-total .stars {
+  font-size: 2.8rem;
+}
+
+.rating-total strong {
+  font-size: 1.8rem;
+}
+
 @media (max-width: 800px) {
+  nav ul {
+    gap: 15px;
+  }
+
   /* Crop the empty sides so the text stays readable */
   .picture {
     aspect-ratio: 600 / 490;

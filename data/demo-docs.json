@@ -1,0 +1,35 @@
+{
+  "questions": [
+    {"question": "Can a customer return an order after 30 days?", "keywords": ["customer", "return", "order", "30", "days"], "answer": "Yes. Unopened orders can be returned for up to 45 days.", "source": "returns-policy.pdf", "page": 2, "highlight": "returned for up to 45 days", "map": "returns.svg", "alt": "Map of all the documents, grouped by topic: the question is linked to its three closest documents in Orders", "matches": [{"name": "returns-policy.pdf", "score": 92}, {"name": "complaints-guide.pdf", "score": 58}, {"name": "warranty-terms.pdf", "score": 51}]},
+    {"question": "How do I report sick leave?", "keywords": ["report", "sick", "leave"], "answer": "Tell your manager before your shift starts, then upload the doctor's certificate to the staff portal within three days.", "source": "absence-policy.pdf", "page": 1, "highlight": "notify your manager before your shift starts", "map": "sick-leave.svg", "alt": "Map of all the documents, grouped by topic: the question is linked to its three closest documents in Human resources", "matches": [{"name": "absence-policy.pdf", "score": 89}, {"name": "payroll-notes.pdf", "score": 47}, {"name": "training-plan.pdf", "score": 44}]},
+    {"question": "How many days off do I get for moving house?", "keywords": ["days", "off", "moving", "house"], "answer": "One paid day. Two if your new home is in another province.", "source": "collective-agreement.pdf", "page": 14, "highlight": "one day of paid leave", "map": "moving-house.svg", "alt": "Map of all the documents, grouped by topic: the question is linked to its three closest documents in Human resources", "matches": [{"name": "collective-agreement.pdf", "score": 87}, {"name": "payroll-notes.pdf", "score": 49}, {"name": "training-plan.pdf", "score": 42}]},
+    {"question": "The screen goes black when I turn it on", "keywords": ["screen", "black", "turn"], "answer": "An earlier ticket describes the same fault. It was solved by reseating the video cable.", "source": "support-ticket-2381", "page": 1, "highlight": "the display stays dark after pressing the power button", "map": "black-screen.svg", "alt": "Map of all the documents, grouped by topic: the question is linked to its three closest documents in Support tickets", "matches": [{"name": "support-ticket-2381", "score": 85}, {"name": "support-ticket-2417", "score": 63}, {"name": "support-ticket-2102", "score": 55}]},
+    {"question": "Can we leave the supplier contract early?", "keywords": ["leave", "supplier", "contract", "early"], "answer": "Yes. Either party can end it early with 90 days' written notice. Fees already invoiced must still be paid.", "source": "supplier-agreement.pdf", "page": 7, "highlight": "ninety days' written notice", "map": "contract.svg", "alt": "Map of all the documents, grouped by topic: the question is linked to its three closest documents in Contracts", "matches": [{"name": "supplier-agreement.pdf", "score": 90}, {"name": "nda-template.pdf", "score": 52}, {"name": "lease-office.pdf", "score": 46}]}
+  ],
+  "documents": [
+    {"name": "returns-policy.pdf", "text": "Unopened orders can be returned for up to 45 days from delivery. The refund is paid to the original payment method."},
+    {"name": "shipping-terms.pdf", "text": "Parcels leave the warehouse within two working days. Delivery times depend on the destination."},
+    {"name": "warranty-terms.pdf", "text": "Hardware is covered for two years against manufacturing faults."},
+    {"name": "price-list.pdf", "text": "Prices are reviewed every January. Volume discounts apply from fifty units."},
+    {"name": "complaints-guide.pdf", "text": "Every complaint gets a first reply within one working day, with a reference number."},
+    {"name": "absence-policy.pdf", "text": "In case of medical absence, notify your manager before your shift starts and upload the doctor's certificate to the staff portal within three days."},
+    {"name": "collective-agreement.pdf", "text": "A change of residence entitles the employee to one day of paid leave. If the new home is in another province, the entitlement is two days."},
+    {"name": "holiday-calendar.pdf", "text": "Office closing dates and public holidays for the current year."},
+    {"name": "onboarding-guide.pdf", "text": "New employees receive a laptop, a badge and a mentor during the first week."},
+    {"name": "payroll-notes.pdf", "text": "Salaries are paid on the last working day of each month."},
+    {"name": "training-plan.pdf", "text": "Each team member can book forty hours of courses a year."},
+    {"name": "support-ticket-2381", "text": "Customer writes that the display stays dark after pressing the power button, although the fan is running. Solved by reseating the video cable."},
+    {"name": "support-ticket-1904", "text": "Printer not found on the network after a router change. Solved by assigning a fixed address."},
+    {"name": "support-ticket-2102", "text": "Laptop battery drains overnight. Solved with a firmware update."},
+    {"name": "support-ticket-2250", "text": "User cannot sign in after changing the password. Solved by clearing saved credentials."},
+    {"name": "support-ticket-2417", "text": "Monitor flickers when the dock is connected. Solved by replacing the dock."},
+    {"name": "supplier-agreement.pdf", "text": "Early termination is possible for either party with ninety days' written notice. Fees already invoiced remain payable."},
+    {"name": "lease-office.pdf", "text": "The office lease runs for five years and renews every year after that."},
+    {"name": "nda-template.pdf", "text": "Both parties keep shared information confidential for three years."},
+    {"name": "maintenance-sla.pdf", "text": "Critical incidents are answered within four hours on working days."},
+    {"name": "reception-note.eml", "text": "Please leave a printed copy of the supplier contract at reception early on Monday."},
+    {"name": "expense-rules.pdf", "text": "Travel expenses need a receipt and are claimed before the fifth of the next month."},
+    {"name": "budget-2026.xlsx", "text": "Planned spending by department for the year."},
+    {"name": "invoice-process.pdf", "text": "Invoices are approved by the budget owner and paid after thirty days."}
+  ]
+}

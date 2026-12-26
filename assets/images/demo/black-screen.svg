@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+<defs><radialGradient id="g" cx="0.35" cy="0.28" r="0.95"><stop offset="0" stop-color="#3354d1"/><stop offset="0.45" stop-color="#1d3fbb"/><stop offset="1" stop-color="#11246e"/></radialGradient></defs>
+<rect width="560" height="460" fill="url(#g)"/>
+<text x="130" y="40" fill="#c5d1fb">Orders</text>
+<text x="425" y="40" fill="#c5d1fb">Human resources</text>
+<text x="125" y="250" fill="#fff" font-weight="bold">Support tickets</text>
+<text x="435" y="250" fill="#c5d1fb">Contracts</text>
+<text x="292" y="360" fill="#c5d1fb">Finance</text>
+<path d="M135 298L150 350" stroke="#f5a524" stroke-width="3"/>
+<path d="M135 298L75 305" stroke="#f5a524" stroke-width="3"/>
+<path d="M135 298L195 285" stroke="#f5a524" stroke-width="3"/>
+<circle cx="45" cy="75" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="205" cy="80" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="50" cy="165" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="85" cy="115" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="150" cy="185" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="330" cy="95" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="415" cy="100" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="490" cy="70" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="530" cy="115" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="480" cy="185" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="375" cy="172" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="40" cy="275" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="195" cy="285" r="8" fill="#fff"/>
+<circle cx="40" cy="350" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="75" cy="305" r="8" fill="#fff"/>
+<circle cx="150" cy="350" r="8" fill="#fff"/>
+<circle cx="455" cy="335" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="475" cy="275" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="365" cy="280" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="525" cy="285" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="530" cy="325" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="262" cy="386" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="292" cy="405" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="324" cy="388" r="5.5" fill="#fff" fill-opacity="0.55"/>
+<circle cx="135" cy="298" r="11" fill="#f5a524" stroke="#fff" stroke-width="3"/>
+<rect x="55.5" y="363" width="189" height="28" rx="6" fill="#fff"/><text x="150" y="383" fill="#1c2233" font-weight="bold">support-ticket-2381</text>
+<g fill="#fff" font-size="15" text-anchor="start"><circle cx="176" cy="438" r="6"/><text x="189" y="443">Documents</text><circle cx="290" cy="438" r="6" fill="#f5a524"/><text x="303" y="443">Your question</text></g></svg>

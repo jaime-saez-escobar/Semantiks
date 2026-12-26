@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semantiks | Demo</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/demo.css">
 </head>
 <body>
   <header>
@@ -24,9 +25,69 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Demo</h1>
-    <p>Content coming in Phase 3.</p>
+  <main class="wide">
+    <section class="demo-head">
+      <div class="inner">
+        <h1>Ask in your own words</h1>
+        <p class="lead">Pick a question and see which documents Semantiks finds by meaning.</p>
+        <p class="note">Sample documents and prepared answers</p>
+      </div>
+    </section>
+
+    <section class="demo-body">
+      <div class="inner">
+        <p id="status" role="status">Loading the demo...</p>
+        <noscript><p>The demo needs JavaScript.</p></noscript>
+        <div id="app" class="app" hidden>
+          <div id="questions" class="questions" role="group" aria-label="Example questions"></div>
+          <div class="app-body">
+            <div class="chat" aria-live="polite">
+              <p id="question" class="question bubble"></p>
+              <p id="answer" class="answer"></p>
+              <p class="doc">
+                <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M5 2h10l5 5v15H5z M15 2v5h5 M8 12h9 M8 16h9"/></svg>
+                <span><strong id="source"></strong><br><span id="page"></span></span>
+              </p>
+              <figure class="passage">
+                <figcaption>Original passage</figcaption>
+                <blockquote id="passage"></blockquote>
+              </figure>
+            </div>
+            <img id="map" class="map" src="../assets/images/demo/returns.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="compare" hidden>
+      <div class="inner">
+        <h2>Same question, two kinds of search</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Exact word search</h3>
+            <p class="how">Documents that contain all these words</p>
+            <ul id="words" class="words"></ul>
+            <p id="count" class="count"></p>
+            <ul id="exact" class="found"></ul>
+          </div>
+          <div class="card card-semantiks">
+            <h3>Semantiks</h3>
+            <p class="how">The three documents closest in meaning, with their similarity</p>
+            <ol id="matches" class="matches"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tinted closing">
+      <div class="inner">
+        <h2>Want to see it with your own documents?</h2>
+        <p class="actions">
+          <a class="btn" href="contact.html">Request a demo</a>
+          <a class="btn btn-outline" href="product.html#pricing">See the plans</a>
+        </p>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -37,5 +98,6 @@
       <li><a href="faq.html">FAQ</a></li>
     </ul>
   </footer>
+  <script src="../js/demo.js"></script>
 </body>
 </html>
