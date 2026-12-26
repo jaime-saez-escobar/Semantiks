@@ -233,10 +233,35 @@ figcaption {
   height: auto;
 }
 
+.reviews {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.wide .label {
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.wide .rating {
+  margin-bottom: 10px;
+}
+
+/* The gold part of the stars grows with --score (0 to 5) */
+.stars {
+  font-size: 1.3rem;
+  line-height: 1;
+  color: transparent;
+  background: linear-gradient(90deg, #e8a100 calc(var(--score) * 20%), #d5d9e6 0);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
 @media (max-width: 800px) {
   .hero,
   .columns,
-  .cards {
+  .cards,
+  .reviews {
     grid-template-columns: 1fr;
   }
 
