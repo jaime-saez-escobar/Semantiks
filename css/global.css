@@ -233,6 +233,33 @@ figcaption {
   height: auto;
 }
 
+.diagram figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+/* Both plan buttons sit at the bottom of their card, at the same height */
+#pricing .card {
+  display: flex;
+  flex-direction: column;
+}
+
+#pricing .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.picture {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin: 20px 0 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
 .reviews {
   grid-template-columns: repeat(3, 1fr);
 }
@@ -258,6 +285,12 @@ figcaption {
 }
 
 @media (max-width: 800px) {
+  /* Crop the empty sides so the text stays readable */
+  .picture {
+    aspect-ratio: 600 / 490;
+    object-fit: cover;
+  }
+
   .hero,
   .columns,
   .cards,
