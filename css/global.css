@@ -29,12 +29,17 @@ nav ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 15px;
+  gap: 8px 28px;
 }
 
 nav a {
   text-decoration: none;
   color: #222;
+}
+
+/* Home link */
+nav li:first-child a {
+  color: var(--blue);
 }
 
 .logo {
@@ -233,10 +238,84 @@ figcaption {
   height: auto;
 }
 
+/* Both plan buttons sit at the bottom of their card, at the same height */
+#pricing .card {
+  display: flex;
+  flex-direction: column;
+}
+
+#pricing .btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.picture {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  margin: 20px 0 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.reviews {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.wide .label {
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.wide .rating {
+  margin-bottom: 10px;
+}
+
+/* The gold part of the stars grows with --score (0 to 5) */
+.stars {
+  font-size: 1.3rem;
+  line-height: 1;
+  color: transparent;
+  background: linear-gradient(90deg, #e8a100 calc(var(--score) * 20%), #d5d9e6 0);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Stars and score right next to the title */
+.wide .rating-total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  margin: -5px auto 10px 0;
+  line-height: 1;
+}
+
+.rating-total .stars {
+  font-size: 2.8rem;
+}
+
+.rating-total strong {
+  font-size: 1.8rem;
+}
+
 @media (max-width: 800px) {
+  nav ul {
+    gap: 15px;
+  }
+
+  /* Crop the empty sides so the text stays readable */
+  .picture {
+    aspect-ratio: 600 / 490;
+    object-fit: cover;
+  }
+
   .hero,
   .columns,
-  .cards {
+  .cards,
+  .reviews {
     grid-template-columns: 1fr;
   }
 

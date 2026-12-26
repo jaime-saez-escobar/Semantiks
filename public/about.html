@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semantiks | About</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/about.css">
 </head>
 <body>
   <header>
@@ -24,70 +25,84 @@
     </nav>
   </header>
 
-  <main>
-    <h1>About Semantiks</h1>
-
-    <section id="mission-vision">
-      <h2>Our Mission & Vision</h2>
-
-      <h3>Mission</h3>
-      <p>
-        Traditional search engines only look for exact word matches, often missing relevant
-        articles and documents that talk about the same topic. At Semantiks, our mission
-        is to provide companies with an embedding-based search platform that understands
-        meaning and relationships. For example, searching for <em>"tennis"</em> won't just
-        return documents containing that exact word—it will also surface content related to
-        Rafa Nadal or tennis balls. Even better, our search remembers your session context:
-        if you follow up a search for <em>"tennis"</em> with <em>"balls"</em>, Semantiks
-        connects both concepts to show articles relevant to both, until you choose to start
-        a new search.
-      </p>
-
-      <h3>Vision</h3>
-      <p>
-        We envision a future where finding information across any company is simple and
-        effortless. Instead of having to remember exact titles, phrasing, capitalization,
-        or specific dates like <em>"tennis and Rafa Nadal in 2020,"</em> users will be able
-        to discover verified, interconnected information just by combining concepts. We want
-        to move past fragile keyword matching that discards great sources over minor
-        formatting differences, making search about the relationship between ideas.
-      </p>
-    </section>
-<section id="our-story">
-      <h2>Our Story</h2>
-      <p>
-        Semantiks was born from our research into static and contextual embeddings.
-        While humans naturally picture language as an interconnected map of ideas,
-        computers represent words as vectors across millions of dimensions. We were
-        fascinated by how those vectors shift depending on context—understanding, for
-        example, that the word <em>"bank"</em> means something completely different in
-        a sentence about a school of clownfish than in one about money.
-      </p>
-      <p>
-        That insight inspired us to take contextual embeddings a step further. Instead
-        of stopping at disambiguating isolated words, we created Semantiks to turn
-        those semantic relationships into an intuitive, context-aware search experience
-        built for real businesses.
-      </p>
+  <main class="wide">
+    <section>
+      <div class="inner hero">
+        <div>
+          <h1>About <span class="brand">Semantiks</span></h1>
+          <p class="lead">Traditional search looks for exact words. We help companies search by meaning.</p>
+          <div class="actions">
+            <a class="btn" href="team.html">Meet the team</a>
+            <a class="btn btn-outline" href="product.html">See the product</a>
+          </div>
+        </div>
+        <div class="card">
+          <p class="label">Example of a search by meaning</p>
+          <p class="question">tennis</p>
+          <ul class="found">
+            <li>Rafa Nadal <span>related person</span></li>
+            <li>Tennis balls <span>related object</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section id="organization">
-      <h2>Organisational Structure</h2>
-      <p>
-        As a two-founder startup built by computer engineering students, Semantiks
-        operates with a flat, collaborative structure. Rather than splitting into rigid
-        departments, both of us are directly involved in every aspect of the company—
-        from technical development (architecture, embedding models, and the web
-        platform) to business development (strategy, product direction, and user
-        experience).
-      </p>
-      <p>
-        Get to know our co-founders and visit their individual pages:
-      </p>
-      <ul>
-        <li><a href="team-jaime.html">Jaime</a> — Co-founder</li>
-        <li><a href="team-sofia.html">Sofía</a> — Co-founder</li>
-      </ul>
+    <section class="tinted" id="mission-vision" aria-label="Mission and vision">
+      <div class="inner">
+        <div class="cards">
+          <div class="card">
+            <h2>Our mission</h2>
+            <p class="key">Give companies a search that understands meaning and relationships.</p>
+            <p>It also remembers your session. Search for "tennis", then "balls", and you get results about both until you start a new search.</p>
+          </div>
+          <div class="card">
+            <h2>Our vision</h2>
+            <p class="key">A future where finding information in any company is simple.</p>
+            <p>Nobody should have to remember exact titles, dates or capital letters. Combining ideas should be enough.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="our-story">
+      <div class="inner hero">
+        <div>
+          <h2>Our story</h2>
+          <p>Semantiks was born from our research into static and contextual embeddings.</p>
+          <p>People picture language as a map of connected ideas. Computers represent words as vectors, and those vectors change with the context: "bank" means one thing next to a river and another next to money.</p>
+          <p>We wanted to go beyond single words, so we turned those relationships into a search for real businesses.</p>
+        </div>
+        <img class="picture" src="../assets/images/two-meanings.svg" width="520" height="340" alt="The word bank linked to two groups of words: money, with loan, account and savings, and river, with water, shore and fish.">
+      </div>
+    </section>
+
+    <section class="tinted" id="organization">
+      <div class="inner">
+        <h2>Organisational structure</h2>
+        <p class="lead">We are two computer engineering students and co-founders. There are no departments: we both work on everything.</p>
+        <div class="cards">
+          <a class="card person" href="team-jaime.html">
+            <span class="initial" aria-hidden="true">J</span>
+            <span><strong>Jaime</strong>Co-founder</span>
+            <span class="more">See personal page</span>
+          </a>
+          <a class="card person" href="team-sofia.html">
+            <span class="initial" aria-hidden="true">S</span>
+            <span><strong>Sofía</strong>Co-founder</span>
+            <span class="more">See personal page</span>
+          </a>
+        </div>
+        <div class="columns shared">
+          <div>
+            <h3>Technical development</h3>
+            <p>Architecture, embedding models and the web platform.</p>
+          </div>
+          <div>
+            <h3>Business development</h3>
+            <p>Strategy, product direction and user experience.</p>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 

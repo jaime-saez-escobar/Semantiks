@@ -1,0 +1,230 @@
+/* Demo page. Colours and base classes come from global.css */
+.wide section.demo-head {
+  padding-bottom: 24px;
+}
+
+.wide .demo-head .lead {
+  margin-bottom: 8px;
+}
+
+.wide .note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.wide section.demo-body {
+  padding-top: 8px;
+}
+
+/* The demo looks like one application window */
+.app {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.app[hidden],
+.compare[hidden] {
+  display: none;
+}
+
+.questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--tint);
+}
+
+.questions button {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.questions button:hover {
+  border-color: var(--blue);
+}
+
+.questions button[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+.questions button:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid #f5a524;
+  outline-offset: 2px;
+}
+
+.app-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+}
+
+.wide .bubble {
+  align-self: flex-end;
+  max-width: 85%;
+  margin-bottom: 28px;
+  border-radius: 12px 12px 0 12px;
+}
+
+.wide .answer {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+.wide .doc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.doc svg {
+  flex: none;
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.doc strong {
+  color: var(--text);
+}
+
+.passage {
+  margin: 12px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.passage figcaption {
+  font-size: 0.85rem;
+}
+
+.passage blockquote {
+  margin: 6px 0 0;
+}
+
+.passage mark {
+  background: #fde3b0;
+  color: inherit;
+}
+
+/* The map fills its half of the window */
+.map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 460px;
+  object-fit: cover;
+}
+
+.wide section.compare {
+  padding-top: 8px;
+}
+
+.wide .how {
+  color: var(--muted);
+}
+
+.words,
+.found,
+.matches {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.words li {
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.wide .count {
+  margin: 22px 0 6px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.found li {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.card-semantiks {
+  border-color: var(--blue);
+}
+
+.matches li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+
+.bar {
+  grid-column: 1 / -1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--tint);
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--blue);
+}
+
+.wide .closing {
+  text-align: center;
+}
+
+.closing .actions {
+  justify-content: center;
+  margin: 20px 0 0;
+}
+
+@media (max-width: 800px) {
+  .app-body {
+    grid-template-columns: 1fr;
+  }
+
+  .questions,
+  .chat {
+    padding: 18px;
+  }
+
+  .map {
+    height: auto;
+    min-height: 0;
+  }
+}

@@ -1,0 +1,102 @@
+/* About page. Colours and common blocks come from global.css */
+
+.found {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.found li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: bold;
+}
+
+.found li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.found span {
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.brand {
+  color: var(--blue);
+}
+
+#mission-vision .cards {
+  margin-top: 0;
+}
+
+#mission-vision h2 {
+  font-size: 1.25rem;
+}
+
+.wide .key {
+  color: var(--blue);
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+/* The whole card is a link to the personal page */
+.person {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.person:hover,
+.person:focus-visible {
+  border-color: var(--blue);
+}
+
+.person strong {
+  display: block;
+  color: var(--text);
+  font-size: 1.25rem;
+}
+
+.initial {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.more {
+  margin-left: auto;
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.shared {
+  margin-top: 32px;
+}
+
+@media (min-width: 801px) {
+  .shared {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  /* This picture has no empty sides to crop */
+  .picture {
+    aspect-ratio: 520 / 340;
+  }
+}
