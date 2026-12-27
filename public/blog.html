@@ -26,7 +26,109 @@
 
   <main>
     <h1>Blog</h1>
-    <p>Content coming in Phase 3.</p>
+    <p>Product news, explanations and customer stories from the Semantiks team.</p>
+
+    <article id="demo-online">
+      <h2>Our interactive demo is online</h2>
+      <p><em>Product milestone, December 2026</em></p>
+      <p>
+        You can now see Semantiks at work without installing anything. The
+        <a href="demo.html">Demo</a> page has five questions that people ask at work,
+        such as "Can a customer return an order after 30 days?" or "How do I report sick
+        leave?".
+      </p>
+      <p>
+        For each question you see the answer, the document it came from and the original
+        passage. A map shows which documents are closest in meaning, and below it you
+        can compare what a search by exact words would have found.
+      </p>
+      <p>
+        The documents are samples and the answers are prepared in advance. If you want to
+        see it with your own documents, <a href="contact.html">write to us</a>.
+      </p>
+    </article>
+
+    <article id="hosting-options">
+      <h2>You can now choose which parts we host</h2>
+      <p><em>Update, December 2026</em></p>
+      <p>
+        Semantiks has three parts: an embedding model, a vector database and an LLM. Until
+        now, the choice was simple: you host everything or we do. But some companies already
+        have a server for the database and only need help with the models.
+      </p>
+      <p>
+        With the Service plan you can pick one part, two or all three, and each one has its
+        own monthly price. If you prefer to keep everything on your own servers, the Product
+        plan is still a one-time payment.
+      </p>
+      <p>
+        The prices are on the <a href="product.html#pricing">Product</a> page.
+      </p>
+    </article>
+
+    <article id="what-is-an-embedding">
+      <h2>What is an embedding?</h2>
+      <p><em>Insight, December 2026</em></p>
+      <p>
+        A computer does not know that "sick leave" and "medical absence" mean almost the
+        same. To a normal search they are different words, so if you type one you will not
+        find the other.
+      </p>
+      <p>
+        An embedding solves this by turning a text into a list of numbers, called a vector.
+        Think of the numbers as coordinates on a map: texts with similar meanings end up
+        close together, and unrelated texts end up far apart. A real map has two
+        coordinates. An embedding has hundreds. For example, the open model
+        <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2">all-MiniLM-L6-v2</a>
+        uses 384.
+      </p>
+      <h3>Static and contextual embeddings</h3>
+      <p>
+        The first embedding models gave each word one fixed vector. That is a problem with
+        words like "bank", which can be next to a river or full of money. Contextual models
+        read the whole sentence first, so "bank" gets a different vector in each case.
+      </p>
+      <h3>How we use them</h3>
+      <p>
+        We turn your documents into vectors once and store them. When somebody asks a
+        question, we turn the question into a vector too and look for the documents that are
+        closest to it.
+      </p>
+      <h3>What they do not do</h3>
+      <p>
+        Close in meaning does not always mean correct. An embedding can find a text about the
+        right topic that does not answer the question. That is why Semantiks always shows the
+        source, so you can check it.
+      </p>
+    </article>
+
+    <article id="case-study">
+      <h2>Case study: a support team that stopped solving the same problem twice</h2>
+      <p><em>Case study, December 2026. The company in this story is fictional.</em></p>
+      <h3>The problem</h3>
+      <p>
+        An online shop that sells computers keeps thousands of old support tickets. The
+        solution to a new problem is often in one of them, but customers never describe it
+        with the same words. One writes "the screen goes black when I turn it on" and another
+        wrote "the display stays dark after pressing the power button". Searching for the
+        first sentence did not find the second.
+      </p>
+      <h3>What they did</h3>
+      <p>
+        They chose the Product plan, because the tickets contain customer data and had to
+        stay on their own servers. We installed the three parts next to their ticket
+        database, which did not change, and indexed the old tickets.
+      </p>
+      <h3>The result</h3>
+      <p>
+        Now an agent pastes the customer's message and gets the closest past tickets. For the
+        black screen, the first one already had the solution: reseat the video cable. New
+        agents can find it on their own instead of asking a colleague.
+      </p>
+      <p>
+        You can try this same question in the <a href="demo.html">Demo</a>.
+      </p>
+    </article>
   </main>
 
   <footer>
