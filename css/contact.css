@@ -1,0 +1,139 @@
+/* Contact page. Colours and common blocks come from global.css */
+
+/* The light background fills the page down to the footer */
+main {
+  flex: 1;
+  background: var(--tint);
+}
+
+.wide section {
+  padding-top: 28px;
+}
+
+.contact {
+  max-width: 960px;
+  text-align: center;
+}
+
+.contact h1,
+.contact .lead {
+  max-width: none;
+}
+
+.contact h1 {
+  margin-bottom: 8px;
+}
+
+.contact h2 {
+  font-size: 1.4rem;
+}
+
+#contact-info ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 28px;
+  margin: 0;
+  padding: 0;
+}
+
+#contact-info {
+  margin-top: 28px;
+}
+
+#contact-info h2 {
+  font-size: 1.15rem;
+}
+
+#contact-form-section {
+  margin-top: 24px;
+  padding: 36px 40px;
+  text-align: left;
+}
+
+#contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 18px;
+}
+
+/* Name and email share a row, the rest use the full width */
+#contact-form > :nth-child(n + 3) {
+  grid-column: 1 / -1;
+}
+
+#contact-form label {
+  font-weight: bold;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 6px;
+  padding: 14px 16px;
+  border: 1px solid #8a94ad;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+#contact-form textarea {
+  display: block;
+  min-height: 220px;
+  resize: vertical;
+}
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+  border-color: var(--blue);
+  outline: 2px solid var(--blue);
+}
+
+#contact-form .btn {
+  justify-self: start;
+  padding: 13px 28px;
+  font-size: 1.05rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Hidden until the form is sent */
+#toast-notification {
+  display: none;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(28, 34, 51, 0.25);
+}
+
+#toast-close {
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  #contact-form-section {
+    padding: 26px;
+  }
+
+  #contact-form {
+    grid-template-columns: 1fr;
+  }
+}

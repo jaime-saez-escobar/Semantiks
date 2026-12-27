@@ -1,0 +1,68 @@
+/* FAQ page. Colours and common blocks come from global.css */
+
+#faq h2 {
+  color: var(--blue);
+}
+
+.faq-list {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.faq-list details {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Hide the default arrow and use a plus / minus sign */
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary::after {
+  content: "+";
+  color: var(--blue);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.faq-list details[open] summary::after {
+  content: "\2212";
+}
+
+.faq-list summary:hover {
+  color: var(--blue);
+}
+
+.faq-list p {
+  max-width: 760px;
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+.faq-list a,
+.legal a {
+  color: var(--blue);
+}
+
+.legal {
+  margin-top: 0;
+}
+
+.legal h2 {
+  font-size: 1.4rem;
+}
+
+.legal p:last-child {
+  margin-bottom: 0;
+}
