@@ -1,0 +1,65 @@
+/* Partners page. Colours and common blocks come from global.css */
+
+.partner-list {
+  display: grid;
+  gap: 24px;
+}
+
+/* Logo on the left, text on the right */
+.partner {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 32px 40px;
+}
+
+.partner img {
+  display: block;
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+}
+
+.wide .part {
+  margin-bottom: 4px;
+  color: var(--blue);
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.wide .partner h2 {
+  margin-bottom: 8px;
+  font-size: 1.5rem;
+}
+
+.why {
+  color: var(--muted);
+}
+
+.why strong {
+  display: block;
+  color: var(--text);
+}
+
+.partner a {
+  color: var(--blue);
+}
+
+.wide #become-a-partner .label {
+  margin: 28px 0 0;
+}
+
+@media (max-width: 800px) {
+  .partner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 26px;
+  }
+
+  .partner img {
+    width: 200px;
+    height: 80px;
+    object-position: left;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle">
+  <defs><radialGradient id="f" cx=".35" cy=".25" r=".95"><stop offset="0" stop-color="#4a6cf0"/><stop offset=".55" stop-color="#1d3fbb"/><stop offset="1" stop-color="#11246e"/></radialGradient></defs>
+  <rect width="520" height="340" fill="url(#f)"/>
+  <path d="M130 118L200 172" stroke="#f5a524" stroke-width="4"/>
+  <g fill="#f5a524"><circle cx="130" cy="118" r="10"/><circle cx="200" cy="172" r="10"/></g>
+  <g fill="#fff"><circle cx="430" cy="92" r="8"/><circle cx="392" cy="276" r="8"/></g>
+  <g fill="#fff"><text x="130" y="94" font-weight="bold">sick leave</text><text x="200" y="208" font-weight="bold">medical absence</text><text x="430" y="70">invoice</text><text x="392" y="308">delivery</text></g>
+</svg>

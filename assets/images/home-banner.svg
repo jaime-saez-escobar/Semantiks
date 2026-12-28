@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700">
+  <defs><radialGradient id="g" cx="0.4" cy="0.3" r="0.9"><stop offset="0" stop-color="#3354d1"/><stop offset="0.45" stop-color="#1d3fbb"/><stop offset="1" stop-color="#11246e"/></radialGradient></defs>
+  <rect width="1600" height="700" fill="url(#g)"/>
+  <path d="M1406 499L1511 452" stroke="#f5a524" stroke-width="4"/>
+  <path d="M1406 499L1518 505" stroke="#f5a524" stroke-width="4"/>
+  <path d="M1406 499L1380 441" stroke="#f5a524" stroke-width="4"/>
+  <circle cx="83" cy="196" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="281" cy="132" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="233" cy="249" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="98" cy="92" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="259" cy="207" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="304" cy="228" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="179" cy="147" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="336" cy="157" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="258" cy="85" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="123" cy="571" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="159" cy="448" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="201" cy="461" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="278" cy="492" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="216" cy="520" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="252" cy="560" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="60" cy="492" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="195" cy="612" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="167" cy="578" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="477" cy="599" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="373" cy="672" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="413" cy="653" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="443" cy="566" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="470" cy="651" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1407" cy="209" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1402" cy="82" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1487" cy="199" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1320" cy="208" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1491" cy="129" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1265" cy="100" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1380" cy="34" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1438" cy="260" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1476" cy="87" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1406" cy="499" r="10" fill="#fff"/>
+  <circle cx="1460" cy="585" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1380" cy="441" r="10" fill="#fff"/>
+  <circle cx="1510" cy="575" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1518" cy="505" r="10" fill="#fff"/>
+  <circle cx="1316" cy="438" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1511" cy="452" r="10" fill="#fff"/>
+  <circle cx="1354" cy="570" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1576" cy="468" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1176" cy="560" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1210" cy="620" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1283" cy="617" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1126" cy="617" r="7" fill="#fff" fill-opacity="0.35"/>
+  <circle cx="1163" cy="674" r="7" fill="#fff" fill-opacity="0.35"/>
+  <path transform="translate(800 285) scale(9.5) translate(-32 -32)" d="M28 18H17a7 7 0 0 0 0 14h4a7 7 0 0 1 0 14H10M38 18v28M54 18L39 32l15 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="800" y="580" fill="#fff" font-family="Arial, sans-serif" font-size="96" font-weight="bold" text-anchor="middle">Semantiks</text>
+</svg>
