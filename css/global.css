@@ -42,6 +42,17 @@ nav li:first-child a {
   color: var(--blue);
 }
 
+/* Page you are on */
+nav a[aria-current] {
+  padding-bottom: 4px;
+  border-bottom: 3px solid var(--blue);
+  font-weight: bold;
+}
+
+nav a[aria-current]:hover {
+  text-decoration: none;
+}
+
 .logo {
   display: flex;
   align-items: center;

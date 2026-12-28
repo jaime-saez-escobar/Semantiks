@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semantiks | Blog</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/blog.css">
 </head>
 <body>
   <header>
@@ -16,7 +17,7 @@
         <li><a href="demo.html">Demo</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="team.html">Team</a></li>
-        <li><a href="blog.html">Blog</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
         <li><a href="partners.html">Partners</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="faq.html">FAQ</a></li>
@@ -24,111 +25,166 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Blog</h1>
-    <p>Product news, explanations and customer stories from the Semantiks team.</p>
+  <main class="wide">
+    <section>
+      <div class="inner hero">
+        <div>
+          <h1>Blog</h1>
+          <p class="lead">Product news, explanations and customer stories from the Semantiks team.</p>
+        </div>
+        <nav class="card posts" aria-label="Posts">
+          <a href="#demo-online"><small>Product milestone</small>Our interactive demo is online</a>
+          <a href="#hosting-options"><small>Update</small>You can now choose which parts we host</a>
+          <a href="#what-is-an-embedding"><small>Insight</small>What is an embedding?</a>
+          <a href="#case-study"><small>Case study</small>A support team that stopped solving the same problem twice</a>
+        </nav>
+      </div>
+    </section>
 
-    <article id="demo-online">
-      <h2>Our interactive demo is online</h2>
-      <p><em>Product milestone, December 2026</em></p>
-      <p>
-        You can now see Semantiks at work without installing anything. The
-        <a href="demo.html">Demo</a> page has five questions that people ask at work,
-        such as "Can a customer return an order after 30 days?" or "How do I report sick
-        leave?".
-      </p>
-      <p>
-        For each question you see the answer, the document it came from and the original
-        passage. A map shows which documents are closest in meaning, and below it you
-        can compare what a search by exact words would have found.
-      </p>
-      <p>
-        The documents are samples and the answers are prepared in advance. If you want to
-        see it with your own documents, <a href="contact.html">write to us</a>.
-      </p>
-    </article>
+    <section class="tinted" id="demo-online">
+      <article class="inner hero">
+        <div>
+          <p class="meta"><strong>Product milestone</strong> December 2026</p>
+          <h2>Our interactive demo is online</h2>
+          <p>
+            You can now see Semantiks at work without installing anything. The
+            <a href="demo.html">Demo</a> page has five questions that people ask at work,
+            such as "Can a customer return an order after 30 days?" or "How do I report sick
+            leave?".
+          </p>
+          <p>
+            For each question you see the answer, the document it came from and the original
+            passage. A map shows which documents are closest in meaning, and below it you
+            can compare what a search by exact words would have found.
+          </p>
+          <p>
+            The documents are samples and the answers are prepared in advance. If you want to
+            see it with your own documents, <a href="contact.html">write to us</a>.
+          </p>
+        </div>
+        <img class="post-picture" src="../assets/images/demo/returns.svg" alt="Map from the demo: a question about returns is linked to the three documents closest in meaning.">
+      </article>
+    </section>
 
-    <article id="hosting-options">
-      <h2>You can now choose which parts we host</h2>
-      <p><em>Update, December 2026</em></p>
-      <p>
-        Semantiks has three parts: an embedding model, a vector database and an LLM. Until
-        now, the choice was simple: you host everything or we do. But some companies already
-        have a server for the database and only need help with the models.
-      </p>
-      <p>
-        With the Service plan you can pick one part, two or all three, and each one has its
-        own monthly price. If you prefer to keep everything on your own servers, the Product
-        plan is still a one-time payment.
-      </p>
-      <p>
-        The prices are on the <a href="product.html#pricing">Product</a> page.
-      </p>
-    </article>
+    <section id="hosting-options">
+      <article class="inner hero">
+        <div>
+          <p class="meta"><strong>Update</strong> December 2026</p>
+          <h2>You can now choose which parts we host</h2>
+          <p>
+            Semantiks has three parts: an embedding model, a vector database and an LLM. Until
+            now, the choice was simple: you host everything or we do. But some companies already
+            have a server for the database and only need help with the models.
+          </p>
+          <p>
+            With the Service plan you can pick one part, two or all three, and each one has its
+            own monthly price. If you prefer to keep everything on your own servers, the Product
+            plan is still a one-time payment.
+          </p>
+          <p>
+            The prices are on the <a href="product.html#pricing">Product</a> page.
+          </p>
+        </div>
+        <div class="card">
+          <p class="label">Example of a Service plan</p>
+          <ul class="parts">
+            <li>Embedding model <span class="ours">Our servers</span></li>
+            <li>Vector database <span>Your server</span></li>
+            <li>LLM <span class="ours">Our servers</span></li>
+          </ul>
+        </div>
+      </article>
+    </section>
 
-    <article id="what-is-an-embedding">
-      <h2>What is an embedding?</h2>
-      <p><em>Insight, December 2026</em></p>
-      <p>
-        A computer does not know that "sick leave" and "medical absence" mean almost the
-        same. To a normal search they are different words, so if you type one you will not
-        find the other.
-      </p>
-      <p>
-        An embedding solves this by turning a text into a list of numbers, called a vector.
-        Think of the numbers as coordinates on a map: texts with similar meanings end up
-        close together, and unrelated texts end up far apart. A real map has two
-        coordinates. An embedding has hundreds. For example, the open model
-        <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2">all-MiniLM-L6-v2</a>
-        uses 384.
-      </p>
-      <h3>Static and contextual embeddings</h3>
-      <p>
-        The first embedding models gave each word one fixed vector. That is a problem with
-        words like "bank", which can be next to a river or full of money. Contextual models
-        read the whole sentence first, so "bank" gets a different vector in each case.
-      </p>
-      <h3>How we use them</h3>
-      <p>
-        We turn your documents into vectors once and store them. When somebody asks a
-        question, we turn the question into a vector too and look for the documents that are
-        closest to it.
-      </p>
-      <h3>What they do not do</h3>
-      <p>
-        Close in meaning does not always mean correct. An embedding can find a text about the
-        right topic that does not answer the question. That is why Semantiks always shows the
-        source, so you can check it.
-      </p>
-    </article>
+    <section class="tinted" id="what-is-an-embedding">
+      <article class="inner">
+        <div class="hero">
+          <div>
+            <p class="meta"><strong>Insight</strong> December 2026</p>
+            <h2>What is an embedding?</h2>
+            <p>
+              A computer does not know that "sick leave" and "medical absence" mean almost the
+              same. To a normal search they are different words, so if you type one you will not
+              find the other.
+            </p>
+            <p>
+              An embedding solves this by turning a text into a list of numbers, called a vector.
+              Think of the numbers as coordinates on a map: texts with similar meanings end up
+              close together, and unrelated texts end up far apart. A real map has two
+              coordinates. An embedding has hundreds. For example, the open model
+              <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2">all-MiniLM-L6-v2</a>
+              uses 384.
+            </p>
+          </div>
+          <img class="post-picture" src="../assets/images/close-meanings.svg" width="520" height="340" alt="Points on a map: sick leave and medical absence are close together, while invoice and delivery are far away.">
+        </div>
+        <div class="columns">
+          <div>
+            <h3>Static and contextual embeddings</h3>
+            <p>
+              The first embedding models gave each word one fixed vector. That is a problem with
+              words like "bank", which can be next to a river or full of money. Contextual models
+              read the whole sentence first, so "bank" gets a different vector in each case.
+            </p>
+          </div>
+          <div>
+            <h3>How we use them</h3>
+            <p>
+              We turn your documents into vectors once and store them. When somebody asks a
+              question, we turn the question into a vector too and look for the documents that are
+              closest to it.
+            </p>
+          </div>
+          <div>
+            <h3>What they do not do</h3>
+            <p>
+              Close in meaning does not always mean correct. An embedding can find a text about the
+              right topic that does not answer the question. That is why Semantiks always shows the
+              source, so you can check it.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
 
-    <article id="case-study">
-      <h2>Case study: a support team that stopped solving the same problem twice</h2>
-      <p><em>Case study, December 2026. The company in this story is fictional.</em></p>
-      <h3>The problem</h3>
-      <p>
-        An online shop that sells computers keeps thousands of old support tickets. The
-        solution to a new problem is often in one of them, but customers never describe it
-        with the same words. One writes "the screen goes black when I turn it on" and another
-        wrote "the display stays dark after pressing the power button". Searching for the
-        first sentence did not find the second.
-      </p>
-      <h3>What they did</h3>
-      <p>
-        They chose the Product plan, because the tickets contain customer data and had to
-        stay on their own servers. We installed the three parts next to their ticket
-        database, which did not change, and indexed the old tickets.
-      </p>
-      <h3>The result</h3>
-      <p>
-        Now an agent pastes the customer's message and gets the closest past tickets. For the
-        black screen, the first one already had the solution: reseat the video cable. New
-        agents can find it on their own instead of asking a colleague.
-      </p>
-      <p>
-        You can try this same question in the <a href="demo.html">Demo</a>.
-      </p>
-    </article>
+    <section id="case-study">
+      <article class="inner hero">
+        <div>
+          <p class="meta"><strong>Case study</strong> December 2026. The company in this story is fictional.</p>
+          <h2>A support team that stopped solving the same problem twice</h2>
+          <h3>The problem</h3>
+          <p>
+            An online shop that sells computers keeps thousands of old support tickets. The
+            solution to a new problem is often in one of them, but customers never describe it
+            with the same words. One writes "the screen goes black when I turn it on" and another
+            wrote "the display stays dark after pressing the power button". Searching for the
+            first sentence did not find the second.
+          </p>
+          <h3>What they did</h3>
+          <p>
+            They chose the Product plan, because the tickets contain customer data and had to
+            stay on their own servers. We installed the three parts next to their ticket
+            database, which did not change, and indexed the old tickets.
+          </p>
+          <h3>The result</h3>
+          <p>
+            Now an agent pastes the customer's message and gets the closest past tickets. For the
+            black screen, the first one already had the solution: reseat the video cable. New
+            agents can find it on their own instead of asking a colleague.
+          </p>
+          <p>
+            You can try this same question in the <a href="demo.html">Demo</a>.
+          </p>
+        </div>
+        <div class="card">
+          <p class="label">New message</p>
+          <p class="question">"The screen goes black when I turn it on"</p>
+          <p class="label">Closest past ticket</p>
+          <p class="question past">"The display stays dark after pressing the power button"</p>
+          <p class="source">Solution: reseat the video cable</p>
+        </div>
+      </article>
+    </section>
   </main>
 
   <footer>

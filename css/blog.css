@@ -1,0 +1,105 @@
+/* Blog page. Colours and common blocks come from global.css */
+
+/* List of posts next to the title */
+.posts {
+  display: block;
+  padding: 10px 26px;
+}
+
+.posts a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  font-weight: bold;
+}
+
+.posts a:last-child {
+  border-bottom: 0;
+}
+
+.posts a:hover {
+  color: var(--blue);
+}
+
+.posts small {
+  display: block;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+article a {
+  color: var(--blue);
+}
+
+.wide .meta {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.meta strong {
+  margin-right: 6px;
+  color: var(--blue);
+}
+
+.post-picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+#what-is-an-embedding .columns {
+  margin-top: 40px;
+}
+
+#case-study h3 {
+  margin-top: 22px;
+}
+
+/* Who hosts each part */
+.parts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.parts li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: bold;
+}
+
+.parts li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.parts span {
+  padding: 4px 12px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  color: var(--blue);
+  font-size: 0.9rem;
+}
+
+.parts .ours {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* The past ticket uses the orange of the diagrams */
+.past {
+  background: #fff4df;
+}
+
+@media (min-width: 801px) {
+  /* The long story starts at the same height as its card */
+  #case-study .hero {
+    align-items: start;
+  }
+}

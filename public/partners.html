@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Semantiks | Partners</title>
   <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/partners.css">
 </head>
 <body>
   <header>
@@ -17,92 +18,86 @@
         <li><a href="about.html">About</a></li>
         <li><a href="team.html">Team</a></li>
         <li><a href="blog.html">Blog</a></li>
-        <li><a href="partners.html">Partners</a></li>
+        <li><a href="partners.html" aria-current="page">Partners</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="faq.html">FAQ</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <h1>Partners</h1>
-    <p>
-      A system like Semantiks needs models, a database and machines to run on. These are the
-      companies we have chosen for each part.
-    </p>
+  <main class="wide">
+    <section>
+      <div class="inner">
+        <h1>Partners</h1>
+        <p class="lead">A system like Semantiks needs models, a database and machines to run on. These are the companies we have chosen for each part.</p>
+      </div>
+    </section>
 
-    <section id="partners">
-      <h2>Hugging Face</h2>
-      <p><em>Embedding models</em></p>
-      <p>
-        Hugging Face is a platform where the machine learning community shares models and
-        datasets. It has millions of open models.
-      </p>
-      <p>
-        Why it matters to us: it is where we look for and compare open embedding models, the
-        part of Semantiks that understands meaning.
-      </p>
-      <p><a href="https://huggingface.co/">Visit huggingface.co</a></p>
-
-      <h2>Qdrant</h2>
-      <p><em>Vector database</em></p>
-      <p>
-        Qdrant develops an open-source vector search engine. It can run in their cloud or on
-        your own servers.
-      </p>
-      <p>
-        Why it matters to us: we need to store the vectors of every document and find the
-        closest ones quickly. It also fits both of our plans, hosted by us or by the customer.
-      </p>
-      <p><a href="https://qdrant.tech/">Visit qdrant.tech</a></p>
-
-      <h2>Mistral AI</h2>
-      <p><em>LLM</em></p>
-      <p>
-        Mistral AI creates language models. Many of them are open-weight, which means that a
-        company can download them and run them on its own machines.
-      </p>
-      <p>
-        Why it matters to us: the LLM writes the answers. With an open-weight model, customers
-        on the Product plan can get those answers without sending their data outside.
-      </p>
-      <p><a href="https://mistral.ai/">Visit mistral.ai</a></p>
-
-      <h2>OVHcloud</h2>
-      <p><em>Hosting</em></p>
-      <p>
-        OVHcloud is a European cloud provider. It offers servers, storage and machines with
-        GPUs.
-      </p>
-      <p>
-        Why it matters to us: on the Service plan we host the parts that the customer
-        chooses, and with a European provider the data can stay in Europe.
-      </p>
-      <p><a href="https://www.ovhcloud.com/en/">Visit ovhcloud.com</a></p>
-
-      <h2>NVIDIA</h2>
-      <p><em>Hardware</em></p>
-      <p>
-        NVIDIA designs GPUs, the processors used to train and run most AI models, and the
-        software that works with them.
-      </p>
-      <p>
-        Why it matters to us: the embedding model and the LLM are much faster on a GPU. It is
-        also the first thing to check when a customer wants to install Semantiks on their own
-        servers.
-      </p>
-      <p><a href="https://www.nvidia.com/en-us/">Visit nvidia.com</a></p>
+    <section class="tinted" id="partners">
+      <div class="inner">
+        <div class="partner-list">
+          <article class="card partner" id="hugging-face">
+            <img src="../assets/images/partners/hugging-face.svg" alt="Hugging Face logo">
+            <div>
+              <p class="part">Embedding models</p>
+              <h2>Hugging Face</h2>
+              <p>Hugging Face is a platform where the machine learning community shares models and datasets. It has millions of open models.</p>
+              <p class="why"><strong>Why it matters to us</strong> It is where we look for and compare open embedding models, the part of Semantiks that understands meaning.</p>
+              <a href="https://huggingface.co/">Visit huggingface.co</a>
+            </div>
+          </article>
+          <article class="card partner" id="qdrant">
+            <img src="../assets/images/partners/qdrant.svg" alt="Qdrant logo">
+            <div>
+              <p class="part">Vector database</p>
+              <h2>Qdrant</h2>
+              <p>Qdrant develops an open-source vector search engine. It can run in their cloud or on your own servers.</p>
+              <p class="why"><strong>Why it matters to us</strong> We need to store the vectors of every document and find the closest ones quickly. It also fits both of our plans, hosted by us or by the customer.</p>
+              <a href="https://qdrant.tech/">Visit qdrant.tech</a>
+            </div>
+          </article>
+          <article class="card partner" id="mistral-ai">
+            <img src="../assets/images/partners/mistral-ai.svg" alt="Mistral AI logo">
+            <div>
+              <p class="part">LLM</p>
+              <h2>Mistral AI</h2>
+              <p>Mistral AI creates language models. Many of them are open-weight, which means that a company can download them and run them on its own machines.</p>
+              <p class="why"><strong>Why it matters to us</strong> The LLM writes the answers. With an open-weight model, customers on the Product plan can get those answers without sending their data outside.</p>
+              <a href="https://mistral.ai/">Visit mistral.ai</a>
+            </div>
+          </article>
+          <article class="card partner" id="ovhcloud">
+            <img src="../assets/images/partners/ovhcloud.svg" alt="OVHcloud logo">
+            <div>
+              <p class="part">Hosting</p>
+              <h2>OVHcloud</h2>
+              <p>OVHcloud is a European cloud provider. It offers servers, storage and machines with GPUs.</p>
+              <p class="why"><strong>Why it matters to us</strong> On the Service plan we host the parts that the customer chooses, and with a European provider the data can stay in Europe.</p>
+              <a href="https://www.ovhcloud.com/en/">Visit ovhcloud.com</a>
+            </div>
+          </article>
+          <article class="card partner" id="nvidia">
+            <img src="../assets/images/partners/nvidia.svg" alt="NVIDIA logo">
+            <div>
+              <p class="part">Hardware</p>
+              <h2>NVIDIA</h2>
+              <p>NVIDIA designs GPUs, the processors used to train and run most AI models, and the software that works with them.</p>
+              <p class="why"><strong>Why it matters to us</strong> The embedding model and the LLM are much faster on a GPU. It is also the first thing to check when a customer wants to install Semantiks on their own servers.</p>
+              <a href="https://www.nvidia.com/en-us/">Visit nvidia.com</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section id="become-a-partner">
-      <h2>Want to work with us?</h2>
-      <p>
-        If your company works with search, language models or hosting, write to us through the
-        <a href="contact.html">Contact</a> page.
-      </p>
+      <div class="inner">
+        <h2>Want to work with us?</h2>
+        <p>If your company works with search, language models or hosting, write to us.</p>
+        <p><a class="btn" href="contact.html">Contact us</a></p>
+        <p class="label">Semantiks is fictional. The companies are real, but there is no agreement with them.</p>
+      </div>
     </section>
-
-    <p><em>Semantiks is fictional. The companies are real, but there is no agreement with them.</em></p>
   </main>
 
   <footer>
