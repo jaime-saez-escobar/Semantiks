@@ -99,12 +99,8 @@
   overflow-wrap: anywhere;
 }
 
-.doc svg {
+.doc img {
   flex: none;
-  fill: none;
-  stroke: var(--blue);
-  stroke-width: 1.6;
-  stroke-linejoin: round;
 }
 
 .doc strong {
