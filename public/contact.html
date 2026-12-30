@@ -80,36 +80,13 @@
       </div>
     </section>
 
-    <!-- Tira de notificación (toast) -->
+    <!-- Notification shown after sending the form -->
     <div id="toast-notification" role="status" aria-live="polite">
       <span>Message sent successfully!</span>
       <button id="toast-close" type="button" aria-label="Close notification">×</button>
     </div>
 
-    <script>
-      const form = document.getElementById("contact-form");
-      const toast = document.getElementById("toast-notification");
-      const toastClose = document.getElementById("toast-close");
-      let toastTimer;
-
-      function hideToast() {
-        toast.style.display = "none";
-      }
-
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        toast.style.display = "flex";
-        form.reset();
-
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(hideToast, 4000);
-      });
-
-      toastClose.addEventListener("click", function () {
-        clearTimeout(toastTimer);
-        hideToast();
-      });
-    </script>
+    <script src="../js/contact.js"></script>
   </main>
 
   <footer>
