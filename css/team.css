@@ -1,4 +1,90 @@
-/* Personal pages. Colours and common blocks come from global.css */
+/* Team page and personal pages. Colours and common blocks come from global.css */
+
+/* Organisational chart: a box on top and two cards joined by lines */
+.wide .chart-top {
+  position: relative;
+  width: fit-content;
+  margin: 32px auto 56px;
+  padding: 16px 32px;
+  border-radius: 12px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.chart {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.chart .card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.chart h3 {
+  font-size: 1.5rem;
+}
+
+.chart .role {
+  margin-bottom: 14px;
+}
+
+.roles {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  line-height: 1.8;
+}
+
+.chart .btn {
+  margin-top: auto;
+}
+
+/* Lines: down from the box, across, and down to each card */
+.chart-top::after,
+.chart .card::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 28px;
+  background: var(--blue);
+}
+
+.chart-top::after {
+  top: 100%;
+}
+
+.chart .card::before {
+  bottom: 100%;
+}
+
+.chart .card::after {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 27px);
+  width: calc(50% + 18px);
+  height: 2px;
+  background: var(--blue);
+}
+
+.chart .card:first-child::after {
+  left: 50%;
+}
+
+.chart .card:last-child::after {
+  right: 50%;
+}
 
 /* Text and photo side by side */
 .person {
@@ -64,6 +150,15 @@
 }
 
 @media (max-width: 800px) {
+  .chart {
+    grid-template-columns: 1fr;
+  }
+
+  .chart .card:last-child::before,
+  .chart .card::after {
+    display: none;
+  }
+
   .person,
   .cv {
     grid-template-columns: 1fr;
