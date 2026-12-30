@@ -1,0 +1,80 @@
+/* Personal pages. Colours and common blocks come from global.css */
+
+/* Text and photo side by side */
+.person {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 72px;
+  align-items: center;
+}
+
+.photo-left {
+  grid-template-columns: 300px 1fr;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.wide .role {
+  margin-bottom: 28px;
+  color: var(--blue);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.cv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 72px;
+  margin-top: 24px;
+}
+
+.wide .cv h3 {
+  padding-top: 16px;
+  border-top: 3px solid var(--blue);
+}
+
+.cv ul {
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.entries li {
+  margin-bottom: 16px;
+}
+
+.entries span {
+  display: block;
+  color: var(--muted);
+}
+
+.wide .back {
+  margin: 28px 0 0;
+}
+
+.back a {
+  color: var(--blue);
+}
+
+@media (max-width: 800px) {
+  .person,
+  .cv {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .cv {
+    gap: 0;
+  }
+
+  .photo {
+    max-width: 300px;
+  }
+}
